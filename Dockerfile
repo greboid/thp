@@ -1,6 +1,6 @@
 ARG BUILDPLATFORM
 
-FROM --platform=${BUILDPLATFORM:-linux/amd64} docker.io/golang:1.27.4 AS build
+FROM --platform=${BUILDPLATFORM:-linux/amd64} docker.io/golang:1.27.5 AS build
 
 ARG TARGETOS
 ARG TARGETARCH
